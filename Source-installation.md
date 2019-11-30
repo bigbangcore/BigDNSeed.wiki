@@ -10,7 +10,7 @@ sudo apt install -y libssl1.0-dev<br>
 
 
 # git clone and build
-git clone https://gitlab.dabank.io/cch/BigDNSeed.git<br>
+git clone https://github.com/bigbangcore/BigDNSeed.git<br>
 cd BigDNSeed<br>
 ./INSTALL.sh<br>
 bigdnseed -help<br>
